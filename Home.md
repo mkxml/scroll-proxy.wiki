@@ -6,7 +6,7 @@ ScrollProxy is a new project designed to help you deal with the scroll event in 
 
 If you just want to take a peek you can test it right now on your browser by going to [ScrollProxy website]() and playing with the demos.
 
-If you want to use it on your project please follow the installation instructions in the [README]() file.
+If you want to use it on your project please follow the installation instructions in the [README](https://github.com/mkautzmann/scroll-proxy/blob/master/README.md) file.
 
 ## Roadmap
 
@@ -14,4 +14,4 @@ We are currently in our first release: version `0.1.0`. This first release purpo
 
 ## Documentation
 
-You can view the entire API documentation [here]() in the wiki and a simplified compilation of the most interesting use cases directly in the [README]() file.
+You can view the entire API documentation [here]() in the wiki and a simplified compilation of the most interesting use cases directly in the [README](https://github.com/mkautzmann/scroll-proxy/blob/master/README.md) file.
