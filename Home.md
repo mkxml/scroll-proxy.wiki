@@ -10,7 +10,7 @@ If you want to use it on your project please follow the installation instruction
 
 ## Roadmap
 
-We are currently in our first release: version `0.1.0`. This first release purpose is to introduce the library, discover bugs and get feedback on how to improve the API for an upcoming version 1.0.0!
+We are currently in version `0.2.0`. The releases `0.x.x` have the objective of introducing the library, discover bugs and get feedback on how to improve the API for an upcoming version 1.0.0!
 
 ## Documentation
 
