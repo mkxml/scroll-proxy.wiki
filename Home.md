@@ -14,4 +14,4 @@ We are currently in version `0.2.0`. The releases `0.x.x` have the objective of 
 
 ## Documentation
 
-You can view the entire API documentation [here]() in the wiki and a simplified compilation of the most interesting use cases directly in the [README](https://github.com/mkautzmann/scroll-proxy/blob/master/README.md) file.
+You can view the entire API documentation [here](http://mkautzmann.github.io/scroll-proxy/docs/) and a simplified compilation of the most interesting use cases directly in the [README](https://github.com/mkautzmann/scroll-proxy/blob/master/README.md) file.
